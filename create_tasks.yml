@@ -1,0 +1,18 @@
+info:
+  name: create_tasks
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8000/tasks/new
+  body:
+    type: json
+    data: '{"title":"Task 4"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

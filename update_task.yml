@@ -1,0 +1,18 @@
+info:
+  name: update_task
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8000/tasks/edit
+  body:
+    type: json
+    data: '{"id": 1,"completed":true}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
