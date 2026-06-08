@@ -1,11 +1,11 @@
 info:
-  name: delete_task
+  name: get_all
   type: http
-  seq: 5
+  seq: 1
 
 http:
-  method: DELETE
-  url: http://localhost:8000/tasks/1
+  method: GET
+  url: http://localhost:8000/tasks
   auth: inherit
 
 settings:
