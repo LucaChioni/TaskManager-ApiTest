@@ -5,7 +5,7 @@ The collection is used to manually test authentication and task management endpo
 
 ## Related Project
 
-- [TaskManager-FastAPI](https://github.com/LucaChioni/TaskManager-Fastapi)
+- [TaskManager-FastAPI](https://github.com/LucaChioni/TaskManager-FastAPI)
 
 ## Tested Features
 
